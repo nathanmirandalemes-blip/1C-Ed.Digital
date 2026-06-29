@@ -1,0 +1,112 @@
+<!-- ========================= -->
+<!-- NÃO ALTERE ESTA PARTE-->
+ <!-- ELEMENTOS DE IDENTIFICAÇÃO E CONFIGURAÇÃO DA PAGINA-->
+<!-- ========================= -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGRINHO 2026</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Tulpen+One&display=swap" rel="stylesheet">
+
+</head>
+
+<!-- ========================= -->
+<!-- ALTERE APENAS ESTA PARTE -->
+<!-- ========================= -->
+<body>
+    <header>
+        <h1> Manifesto: A Terra que Alimenta é a Terra que Resiste</h1>
+        <h3><i>Por nathan</i></h3>
+    </header>
+
+    <section>
+        <p>A relação humana com o solo nunca foi apenas sobre sobrevivência; é um pacto de coexistência. O agronegócio nasceu do pulsar da semente que rompe a terra, transformando o suor do campo no alimento que move as cidades. No entanto, o ritmo do mundo moderno silenciou o ciclo natural. Sustentabilidade não é um conceito técnico ou uma métrica de mercado. Ela é, fundamentalmente, o resgate de uma memória esquecida: a de que somos parte do ecossistema, e não seus donos. Alimentar o planeta só faz sentido se garantirmos que o próprio planeta continue respirando.</p>
+        
+        <h3><i> O Eco do Começo</i></h3>
+
+        <!-- TROQUE PELAS SUAS IMAGENS -->
+        <div class="galeria-imagens">
+            <figure style="margin: 0;">
+                <img src="https://www.piramidal.com.br/wp-content/uploads/2023/09/diferenca-sustentabilidade-e-desenvolvimento-sustentavel.png" alt="uma imagem com floresta e rio">
+            </figure>
+
+            <figure style="margin: 0;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1PRmDTfCyFXI1grlO44eALrM0H10BDnv3zDJwfoKFzA&s=10" alt="um campo com logos relacionados ao agronegocio">
+            </figure>
+        </div>
+    </section>
+
+    <section>
+        <h2> O Solo como Espelho do Futuro </h2>
+
+        <p>
+           Olhar para o campo hoje exige coragem para enxergar além da colheita abundante. Cada hectare cultivado conta uma história sobre o amanhã. Quando desgastamos o solo de forma cega, empobrecemos nossa própria linhagem. O verdadeiro agronegócio de vanguarda compreende que a tecnologia mais avançada não é aquela que domina a natureza, mas a que decodifica sua sabedoria. Preservar as águas, regenerar as matas e respeitar a biodiversidade não são freios para a produtividade. São as únicas garantias de que haverá um amanhã para colher.
+        </p>
+
+        <p>
+           A verdadeira evolução acontece quando o progresso econômico aperta as mãos da conservação ambiental. Não se trata de parar o maquinário, mas de guiar o trator com a consciência de quem protege a raiz. Práticas como o plantio direto, a rotação de culturas e a integração lavoura-pecuária-floresta são atos de reverência ao tempo da Terra. O produtor rural consciente se torna o guardião do bioma. Ele entende que o lucro legítimo floresce quando o ecossistema ao redor prospera junto. A produtividade do futuro é medida em toneladas por hectare, mas também em vida preservada.
+        </p>
+
+        <h3><i>O verdadeiro progresso do campo não se mede pelo que tiramos da terra, mas pelo que somos capazes de devolver a ela.</i></h3>
+    </section>
+
+   <!-- TROQUE PELAS SUAS IMAGENS -->
+    <section>
+        <div class="galeria-imagens">
+            <figure style="margin: 0;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgkxB_qTvT4dEy-_K1OojhlYOR6NK5j_uZNBW8iSGd9_13rX1Lr4i3yLI&s=10" alt="um mundo com muitas plantações">
+            </figure>
+
+            <figure style="margin: 0;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQaPIRbofj1L_fU3CQLyJsUB23Y2o_WRVjxVzCISZWeOTsVV8XKbWu7tNW&s=10" alt="uma plantação">
+            </figure> 
+        </div>
+    </section>
+
+    <section>
+        <h2>CALCULADORA</h2>
+        <p>
+            ela calcula os impactos da sustentabilidade
+        </p>
+    </section>
+
+<!-- ========================= -->
+<!-- NÃO ALTERE A PARTIR DAQUI -->
+<!-- ========================= -->
+
+    <section class="calculadora">
+        <label>Você recicla seu lixo?</label>
+        <select id="reciclagem">
+            <option value="20">Sempre</option>
+            <option value="10">Às vezes</option>
+            <option value="0">Nunca</option>
+        </select>
+
+        <label>Você economiza água?</label>
+        <select id="agua">
+            <option value="20">Sempre</option>
+            <option value="10">Às vezes</option>
+            <option value="0">Nunca</option>
+        </select>
+
+        <label>Você economiza energia?</label>
+        <select id="energia">
+            <option value="20">Sempre</option>
+            <option value="10">Às vezes</option>
+            <option value="0">Nunca</option>
+        </select>
+
+        <button onclick="calcular()">
+            Calcular
+        </button>
+
+        <div id="resultado"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
